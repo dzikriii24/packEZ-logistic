@@ -1,0 +1,222 @@
+{
+  "description": "Dummy data untuk testing packEZ Logistics Management System",
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "role": "admin",
+      "contact": "admin@packez.com"
+    },
+    {
+      "id": "kurir",
+      "name": "Kurir PackEZ",
+      "role": "kurir",
+      "contact": "kurir@packez.com"
+    },
+    {
+      "id": "kurir2",
+      "name": "Budi Santoso",
+      "role": "kurir",
+      "contact": "budi@packez.com"
+    }
+  ],
+  "regions": [
+    {
+      "id": "reg-001",
+      "nama": "Bandung Utara"
+    },
+    {
+      "id": "reg-002",
+      "nama": "Bandung Tengah"
+    },
+    {
+      "id": "reg-003",
+      "nama": "Bandung Selatan"
+    },
+    {
+      "id": "reg-004",
+      "nama": "Bandung Timur"
+    },
+    {
+      "id": "reg-005",
+      "nama": "Bandung Barat"
+    }
+  ],
+  "pakets": [
+    {
+      "id": "pkt-001",
+      "namaPaket": "Laptop Gaming ASUS ROG",
+      "namaPenerima": "Ahmad Fauzi",
+      "alamat": "Jl. Merdeka No. 123, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-15T08:30:00Z",
+      "catatan": "Fragile, handle with care. Laptop gaming high-end",
+      "barcode": "PKT001",
+      "foto": "/images/laptop.jpg"
+    },
+    {
+      "id": "pkt-002",
+      "namaPaket": "Sepatu Nike Air Max",
+      "namaPenerima": "Siti Nurhaliza",
+      "alamat": "Jl. Asia Afrika No. 45, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-14T14:20:00Z",
+      "catatan": "Size 42, warna hitam",
+      "barcode": "PKT002",
+      "foto": "/images/sepatu.jpg"
+    },
+    {
+      "id": "pkt-003",
+      "namaPaket": "Buku Programming React",
+      "namaPenerima": "Budi Santoso",
+      "alamat": "Jl. Diponegoro No. 67, Bandung Selatan",
+      "status": "delivered",
+      "tanggalTambah": "2024-01-13T10:15:00Z",
+      "catatan": "Educational materials, hardcover",
+      "barcode": "PKT003",
+      "scanTimestamp": "2024-01-16T09:30:00Z",
+      "foto": "/images/buku.jpg"
+    },
+    {
+      "id": "pkt-004",
+      "namaPaket": "Headphone Sony WH-1000XM4",
+      "namaPenerima": "Dewi Sartika",
+      "alamat": "Jl. Gatot Subroto No. 89, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-16T11:45:00Z",
+      "catatan": "Wireless headphone, noise cancelling",
+      "barcode": "PKT004",
+      "foto": "/images/headphone.jpg"
+    },
+    {
+      "id": "pkt-005",
+      "namaPaket": "Smartphone Samsung Galaxy S24",
+      "namaPenerima": "Eko Prasetyo",
+      "alamat": "Jl. Pahlawan No. 12, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-15T16:30:00Z",
+      "catatan": "Galaxy S24 Ultra, warna titanium",
+      "barcode": "PKT005",
+      "foto": "/images/smartphone.jpg"
+    },
+    {
+      "id": "pkt-006",
+      "namaPaket": "Kamera Canon EOS R5",
+      "namaPenerima": "Fitriani",
+      "alamat": "Jl. Veteran No. 34, Bandung Selatan",
+      "status": "delivered",
+      "tanggalTambah": "2024-01-12T13:20:00Z",
+      "catatan": "DSLR Camera, professional grade",
+      "barcode": "PKT006",
+      "scanTimestamp": "2024-01-15T14:45:00Z",
+      "foto": "/images/kamera.jpg"
+    },
+    {
+      "id": "pkt-007",
+      "namaPaket": "Mouse Gaming Logitech G Pro X",
+      "namaPenerima": "Gunawan",
+      "alamat": "Jl. Soekarno Hatta No. 56, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-16T09:10:00Z",
+      "catatan": "RGB Mouse, wireless",
+      "barcode": "PKT007",
+      "foto": "/images/mouse.jpg"
+    },
+    {
+      "id": "pkt-008",
+      "namaPaket": "Keyboard Mechanical Corsair K95",
+      "namaPenerima": "Hani",
+      "alamat": "Jl. Ahmad Yani No. 78, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-14T15:40:00Z",
+      "catatan": "Cherry MX Blue switches, RGB",
+      "barcode": "PKT008",
+      "foto": "/images/keyboard.jpg"
+    },
+    {
+      "id": "pkt-009",
+      "namaPaket": "Monitor Gaming 27 inch",
+      "namaPenerima": "Indra Wijaya",
+      "alamat": "Jl. Sudirman No. 90, Bandung Timur",
+      "status": "pending",
+      "tanggalTambah": "2024-01-17T07:20:00Z",
+      "catatan": "4K resolution, 144Hz refresh rate",
+      "barcode": "PKT009",
+      "foto": "/images/monitor.jpg"
+    },
+    {
+      "id": "pkt-010",
+      "namaPaket": "Tablet iPad Pro 12.9",
+      "namaPenerima": "Joko Widodo",
+      "alamat": "Jl. Gatot Subroto No. 200, Bandung Barat",
+      "status": "delivered",
+      "tanggalTambah": "2024-01-11T16:45:00Z",
+      "catatan": "iPad Pro dengan Apple Pencil",
+      "barcode": "PKT010",
+      "scanTimestamp": "2024-01-14T11:20:00Z",
+      "foto": "/images/ipad.jpg"
+    }
+  ],
+  "karungs": [
+    {
+      "id": "krg-001",
+      "namaKarung": "Karung Bandung Utara #1",
+      "wilayah": "Bandung Utara",
+      "jumlahPaket": 3,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-17T08:00:00Z",
+      "statusKarung": "ready",
+      "catatan": "Prioritas tinggi - barang elektronik mahal",
+      "fotoKarung": "/images/karung-1.jpg",
+      "paketIds": ["pkt-001", "pkt-004", "pkt-007"]
+    },
+    {
+      "id": "krg-002",
+      "namaKarung": "Karung Bandung Tengah #1",
+      "wilayah": "Bandung Tengah",
+      "jumlahPaket": 2,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-17T10:00:00Z",
+      "statusKarung": "intransit",
+      "catatan": "Pengiriman reguler, barang elektronik",
+      "fotoKarung": "/images/karung-2.jpg",
+      "paketIds": ["pkt-002", "pkt-005"]
+    },
+    {
+      "id": "krg-003",
+      "namaKarung": "Karung Bandung Selatan #1",
+      "wilayah": "Bandung Selatan",
+      "jumlahPaket": 3,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-16T14:00:00Z",
+      "statusKarung": "completed",
+      "catatan": "Sudah selesai dikirim, semua paket terkirim",
+      "fotoKarung": "/images/karung-3.jpg",
+      "paketIds": ["pkt-003", "pkt-006", "pkt-008"]
+    },
+    {
+      "id": "krg-004",
+      "namaKarung": "Karung Bandung Timur #1",
+      "wilayah": "Bandung Timur",
+      "jumlahPaket": 1,
+      "kurirTerpilih": "kurir2",
+      "jadwalPengiriman": "2024-01-18T09:00:00Z",
+      "statusKarung": "draft",
+      "catatan": "Monitor gaming, fragile",
+      "fotoKarung": "/images/karung-4.jpg",
+      "paketIds": ["pkt-009"]
+    },
+    {
+      "id": "krg-005",
+      "namaKarung": "Karung Bandung Barat #1",
+      "wilayah": "Bandung Barat",
+      "jumlahPaket": 1,
+      "kurirTerpilih": "kurir2",
+      "jadwalPengiriman": "2024-01-15T13:00:00Z",
+      "statusKarung": "completed",
+      "catatan": "iPad Pro sudah terkirim",
+      "fotoKarung": "/images/karung-5.jpg",
+      "paketIds": ["pkt-010"]
+    }
+  ]
+}

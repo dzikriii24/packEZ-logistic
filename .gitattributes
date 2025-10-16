@@ -1,0 +1,21 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Custom for Visual Studio
+*.cs     diff=csharp
+*.sln    merge=union
+*.suo    binary
+*.user   binary
+*.useros binary
+*.scc    binary
+
+# Web files
+*.html   text
+*.css    text
+*.js     text
+*.json   text
+*.ts     text
+*.tsx    text
+
+# Package files
+*.nupkg  binary

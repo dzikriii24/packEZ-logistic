@@ -1,0 +1,152 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "role": "admin",
+      "contact": "admin@packez.com"
+    },
+    {
+      "id": "kurir",
+      "name": "Kurir PackEZ",
+      "role": "kurir",
+      "contact": "kurir@packez.com"
+    }
+  ],
+  "regions": [
+    {
+      "id": "reg-001",
+      "nama": "Bandung Utara"
+    },
+    {
+      "id": "reg-002",
+      "nama": "Bandung Tengah"
+    },
+    {
+      "id": "reg-003",
+      "nama": "Bandung Selatan"
+    }
+  ],
+  "pakets": [
+    {
+      "id": "pkt-001",
+      "namaPaket": "Laptop Gaming",
+      "namaPenerima": "Ahmad Fauzi",
+      "alamat": "Jl. Merdeka No. 123, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-15T08:30:00Z",
+      "catatan": "Fragile, handle with care",
+      "barcode": "PKT001"
+    },
+    {
+      "id": "pkt-002",
+      "namaPaket": "Sepatu Nike",
+      "namaPenerima": "Siti Nurhaliza",
+      "alamat": "Jl. Asia Afrika No. 45, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-14T14:20:00Z",
+      "catatan": "Size 42",
+      "barcode": "PKT002"
+    },
+    {
+      "id": "pkt-003",
+      "namaPaket": "Buku Programming",
+      "namaPenerima": "Budi Santoso",
+      "alamat": "Jl. Diponegoro No. 67, Bandung Selatan",
+      "status": "delivered",
+      "tanggalTambah": "2024-01-13T10:15:00Z",
+      "catatan": "Educational materials",
+      "barcode": "PKT003",
+      "scanTimestamp": "2024-01-16T09:30:00Z"
+    },
+    {
+      "id": "pkt-004",
+      "namaPaket": "Headphone Sony",
+      "namaPenerima": "Dewi Sartika",
+      "alamat": "Jl. Gatot Subroto No. 89, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-16T11:45:00Z",
+      "catatan": "Wireless headphone",
+      "barcode": "PKT004"
+    },
+    {
+      "id": "pkt-005",
+      "namaPaket": "Smartphone Samsung",
+      "namaPenerima": "Eko Prasetyo",
+      "alamat": "Jl. Pahlawan No. 12, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-15T16:30:00Z",
+      "catatan": "Galaxy S24",
+      "barcode": "PKT005"
+    },
+    {
+      "id": "pkt-006",
+      "namaPaket": "Kamera Canon",
+      "namaPenerima": "Fitriani",
+      "alamat": "Jl. Veteran No. 34, Bandung Selatan",
+      "status": "delivered",
+      "tanggalTambah": "2024-01-12T13:20:00Z",
+      "catatan": "DSLR Camera",
+      "barcode": "PKT006",
+      "scanTimestamp": "2024-01-15T14:45:00Z"
+    },
+    {
+      "id": "pkt-007",
+      "namaPaket": "Mouse Gaming",
+      "namaPenerima": "Gunawan",
+      "alamat": "Jl. Soekarno Hatta No. 56, Bandung Utara",
+      "status": "pending",
+      "tanggalTambah": "2024-01-16T09:10:00Z",
+      "catatan": "RGB Mouse",
+      "barcode": "PKT007"
+    },
+    {
+      "id": "pkt-008",
+      "namaPaket": "Keyboard Mechanical",
+      "namaPenerima": "Hani",
+      "alamat": "Jl. Ahmad Yani No. 78, Bandung Tengah",
+      "status": "intransit",
+      "tanggalTambah": "2024-01-14T15:40:00Z",
+      "catatan": "Cherry MX Blue",
+      "barcode": "PKT008"
+    }
+  ],
+  "karungs": [
+    {
+      "id": "krg-001",
+      "namaKarung": "Karung Bandung Utara #1",
+      "wilayah": "Bandung Utara",
+      "jumlahPaket": 3,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-17T08:00:00Z",
+      "statusKarung": "ready",
+      "catatan": "Prioritas tinggi - barang elektronik",
+      "fotoKarung": "/images/karung-1.jpg",
+      "paketIds": ["pkt-001", "pkt-004", "pkt-007"]
+    },
+    {
+      "id": "krg-002",
+      "namaKarung": "Karung Bandung Tengah #1",
+      "wilayah": "Bandung Tengah",
+      "jumlahPaket": 2,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-17T10:00:00Z",
+      "statusKarung": "intransit",
+      "catatan": "Pengiriman reguler",
+      "fotoKarung": "/images/karung-2.jpg",
+      "paketIds": ["pkt-002", "pkt-005"]
+    },
+    {
+      "id": "krg-003",
+      "namaKarung": "Karung Bandung Selatan #1",
+      "wilayah": "Bandung Selatan",
+      "jumlahPaket": 3,
+      "kurirTerpilih": "kurir",
+      "jadwalPengiriman": "2024-01-16T14:00:00Z",
+      "statusKarung": "completed",
+      "catatan": "Sudah selesai dikirim",
+      "fotoKarung": "/images/karung-3.jpg",
+      "paketIds": ["pkt-003", "pkt-006", "pkt-008"]
+    }
+  ]
+}
